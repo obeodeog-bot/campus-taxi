@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.campus.taxi"
+    namespace = "edu.campus.taxi"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.campus.taxi"
+        applicationId = "edu.campus.taxi"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -29,6 +29,9 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
+    }
+    buildFeatures {
+        viewBinding = true
     }
 }
 
