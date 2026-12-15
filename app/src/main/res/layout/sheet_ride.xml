@@ -1,0 +1,58 @@
+<?xml version="1.0" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTint="#FFFFFF"
+
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/rideTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="Choose a ride"
+        android:textSize="22sp" />
+
+    <RadioGroup
+        android:id="@+id/rideGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/standard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#EEF2EC"
+            android:minHeight="48dp"
+            android:text="Standard" />
+
+        <RadioButton
+            android:id="@+id/large"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#EEF2EC"
+            android:minHeight="48dp"
+            android:text="Large" />
+    </RadioGroup>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/confirmRide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#126B60"
+        android:minHeight="48dp"
+        android:text="Confirm"
+        app:backgroundTint="#126B60" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/keepRide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="Keep previous selection"
+        app:backgroundTint="#126B60" />
+</LinearLayout>
